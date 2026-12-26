@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f6f2" />
+    <title>Entity Resolution Studio — Artifact Explorer</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Entity Resolution Studio home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>entity<span class="brand-slash">/</span>studio</span>
+      </a>
+      <div class="topbar-meta">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span>Submission artifact viewer</span>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-intro">
+        <div class="eyebrow"><span>BUSINESS ENTITY RESOLUTION</span><span class="eyebrow-line"></span><span>PROJECT WALKTHROUGH</span></div>
+        <div class="intro-grid">
+          <div>
+            <h1>One record.<br /><span>Many signals.</span></h1>
+            <p class="intro-copy">
+              Explore how noisy business records are narrowed to a compact candidate pool,
+              then follow the documented matching pipeline behind the final output.
+            </p>
+          </div>
+          <div class="intro-aside">
+            <div class="aside-index">01 <span>/</span> 02</div>
+            <p>Browse exact records from the supplied run, or open the architecture view for the complete training and inference cascade.</p>
+          </div>
+        </div>
+      </section>
+
+      <aside class="provenance-banner" aria-label="Artifact provenance notice">
+        <span class="notice-icon" aria-hidden="true">i</span>
+        <p><strong>Recorded artifact playback.</strong> The examples below are read from the supplied TSV outputs. This page does not run a model or retrain anything; the outputs contain no per-pair confidence scores or explanations, so none are invented here.</p>
+      </aside>
+
+      <nav class="tabs" role="tablist" aria-label="Project views">
+        <button class="tab-button is-active" id="tab-explorer" type="button" role="tab" aria-selected="true" aria-controls="panel-explorer" data-tab="explorer">
+          <span class="tab-number">01</span><span>Resolution explorer</span><span class="tab-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="tab-button" id="tab-pipeline" type="button" role="tab" aria-selected="false" aria-controls="panel-pipeline" data-tab="pipeline" tabindex="-1">
+          <span class="tab-number">02</span><span>Pipeline &amp; evaluation</span><span class="tab-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="tab-button" id="tab-evidence" type="button" role="tab" aria-selected="false" aria-controls="panel-evidence" data-tab="evidence" tabindex="-1">
+          <span class="tab-number">03</span><span>Data &amp; run evidence</span><span class="tab-arrow" aria-hidden="true">↗</span>
+        </button>
+      </nav>
+
+      <section class="tab-panel" id="panel-explorer" role="tabpanel" aria-labelledby="tab-explorer">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">TEST OUTPUTS / SAMPLE VIEW</div>
+            <h2>Resolution explorer</h2>
+          </div>
+          <div class="data-status"><span class="status-pip"></span><span>9 curated records · source artifacts</span></div>
+        </div>
+
+        <div class="explorer-layout">
+          <aside class="case-rail">
+            <label class="search-wrap" for="case-search">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <input id="case-search" type="search" placeholder="Find an ID or business…" autocomplete="off" />
+              <kbd>/</kbd>
+            </label>
+            <div class="rail-section-label">OUTCOME</div>
+            <div class="filter-stack" role="group" aria-label="Filter examples by output count">
+              <button type="button" class="rail-filter is-active" data-outcome="all"><span>All examples</span><span class="filter-count" id="count-all">—</span></button>
+              <button type="button" class="rail-filter" data-outcome="zero"><span>No selected links</span><span class="filter-count" id="count-zero">—</span></button>
+              <button type="button" class="rail-filter" data-outcome="one"><span>One selected link</span><span class="filter-count" id="count-one">—</span></button>
+              <button type="button" class="rail-filter" data-outcome="many"><span>Multiple links</span><span class="filter-count" id="count-many">—</span></button>
+            </div>
+            <div class="rail-section-label country-label">COUNTRY</div>
+            <div class="country-filters" role="group" aria-label="Filter examples by country">
+              <button type="button" class="country-chip is-active" data-country="all">All</button>
+              <button type="button" class="country-chip" data-country="US">US</button>
+              <button type="button" class="country-chip" data-country="India">India</button>
+              <button type="button" class="country-chip" data-country="France">France</button>
+            </div>
+            <div class="case-list" id="case-list" aria-label="Example records"></div>
+            <p class="rail-footnote">Examples are sampled from the provided test output. The case list is illustrative, not a population summary.</p>
+          </aside>
+
+          <div class="case-detail" id="case-detail" aria-live="polite">
+            <div class="loading-state">Loading the supplied examples…</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tab-panel is-hidden" id="panel-evidence" role="tabpanel" aria-labelledby="tab-evidence" hidden>
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">RAW INPUTS / OUTPUT FILES / PROVENANCE</div>
+            <h2>Data &amp; run evidence</h2>
+          </div>
+          <div class="reported-tag"><span>●</span> File-derived facts, labeled by source</div>
+        </div>
+
+        <div class="evidence-stat-grid">
+          <article class="evidence-stat"><div class="metric-label">TRAINING RECORDS</div><div class="evidence-stat-value" id="evidence-train-records">Loading…</div><div class="metric-caption">Across source 1, source 2, and source 3</div></article>
+          <article class="evidence-stat"><div class="metric-label">TEST RECORDS</div><div class="evidence-stat-value" id="evidence-test-records">Loading…</div><div class="metric-caption">Across source 1, source 2, and source 3</div></article>
+          <article class="evidence-stat"><div class="metric-label">TRAINING LABELS</div><div class="evidence-stat-value" id="evidence-train-links">Loading…</div><div class="metric-caption">Ground-truth links in the supplied training file</div></article>
+          <article class="evidence-stat"><div class="metric-label">FINAL PREDICTIONS</div><div class="evidence-stat-value" id="evidence-test-links">Loading…</div><div class="metric-caption">Selected entity links in the supplied output TSV</div></article>
+        </div>
+
+        <div class="evidence-browser-layout">
+          <article class="surface raw-browser">
+            <div class="surface-heading">
+              <div><div class="section-kicker">SEARCHABLE SAMPLE</div><h3>Raw source records</h3></div>
+              <span class="small-tag">Business name · address · country</span>
+            </div>
+            <p class="evidence-copy">The table contains deterministic samples from the compressed source files, not a copy of every row. Select a row to inspect the raw fields. The original TSV.GZ assets remain the complete source.</p>
+            <div class="data-controls">
+              <label><span>FILE</span><select id="evidence-dataset">
+                <option value="train_source1">Training · Source 1</option>
+                <option value="train_source2">Training · Source 2</option>
+                <option value="train_source3">Training · Source 3</option>
+                <option value="test_source1">Test · Source 1</option>
+                <option value="test_source2">Test · Source 2</option>
+                <option value="test_source3">Test · Source 3</option>
+              </select></label>
+              <label><span>COUNTRY</span><select id="evidence-country"><option value="all">All countries</option></select></label>
+              <label class="evidence-search"><span>SEARCH ID / TEXT</span><input id="evidence-search" type="search" placeholder="Search sampled rows…" autocomplete="off" /></label>
+            </div>
+            <div class="dataset-meta" id="dataset-meta">Loading source statistics…</div>
+            <div class="table-wrap">
+              <table class="evidence-table">
+                <thead><tr><th>ENTITY ID</th><th>COUNTRY</th><th>BUSINESS NAME</th><th>ADDRESS</th></tr></thead>
+                <tbody id="evidence-table-body"><tr><td colspan="4">Loading sampled rows…</td></tr></tbody>
+              </table>
+            </div>
+            <div class="sample-pagination" id="sample-pagination"></div>
+          </article>
+          <aside class="surface record-inspector" id="record-inspector" aria-live="polite">
+            <div class="section-kicker">RAW RECORD INSPECTOR</div>
+            <h3>Select a sampled row</h3>
+            <p>Source values are shown as stored in the TSV; this preview does not apply the model's normalization.</p>
+          </aside>
+        </div>
+
+        <div class="ground-truth-layout">
+          <article class="surface ground-truth-browser">
+            <div class="surface-heading">
+              <div><div class="section-kicker">SUPERVISION / TRAIN SPLIT</div><h3>Ground-truth match examples</h3></div>
+              <span class="small-tag">Linked raw records</span>
+            </div>
+            <p class="evidence-copy">Each example joins one labeled S1 row to the S2/S3 IDs listed in the ground-truth TSV. This is training supervision, not test truth.</p>
+            <div class="gt-case-list" id="ground-truth-list"><div class="loading-state">Loading labeled examples…</div></div>
+          </article>
+          <article class="surface ground-truth-detail" id="ground-truth-detail" aria-live="polite">
+            <div class="section-kicker">SELECTED TRAINING EXAMPLE</div>
+            <h3>Choose a labeled row</h3>
+          </article>
+        </div>
+
+        <div class="evidence-results-layout">
+          <article class="surface output-evidence">
+            <div class="surface-heading">
+              <div><div class="section-kicker">SUBMITTED TEST OUTPUTS</div><h3>What the files show</h3></div>
+              <span class="small-tag">Counts read from TSV.GZ</span>
+            </div>
+            <div class="output-stats-grid" id="output-stats-grid"><div class="loading-state">Calculating output statistics…</div></div>
+            <div class="score-provenance">
+              <div class="score-provenance-head"><span>Reported evaluation</span><span class="small-tag">Methodology-reported</span></div>
+              <p><strong>Public leaderboard F<sub>0.5</sub>: 0.968.</strong> The methodology also reports holdout F<sub>0.5</sub> 0.9800 ± 0.0003 (US 0.985, India 0.972). These are supplied claims, not recomputed by this viewer.</p>
+              <p class="evidence-warning">No test ground truth is included in the provided files. The final test predictions can be counted and inspected, but test-set precision, recall, and F<sub>0.5</sub> cannot be independently calculated from these artifacts.</p>
+            </div>
+          </article>
+          <article class="surface logs-evidence">
+            <div class="logs-status"><span class="logs-status-icon">!</span><div><div class="section-kicker">TRAINING LOGS</div><h3>Historical run logs are not included</h3></div></div>
+            <p>The inspected root files and source package include training data, labels, code, configuration, methodology, and final TSV outputs. They do <strong>not</strong> include epoch-by-epoch logs, a per-stage timings file, saved model checkpoints, or a full run trace.</p>
+            <p>The run instructions describe log and timing outputs, but that is not evidence those logs were produced for the supplied run. This page does not synthesize or imitate them.</p>
+            <div class="runtime-note"><span class="runtime-label">TIMING CONTEXT · REPORTED, NOT VERIFIED HERE</span><p>The supplied methodology describes an approximately five-hour clean run on 32 vCPU and an NVIDIA L4, including roughly 34 minutes of cross-encoder training and about 2.6 hours scoring uncertain pairs. No comparable runtime is available for a basic student laptop; the configuration's GPU stages require suitable CUDA hardware.</p></div>
+          </article>
+        </div>
+        <div class="method-note evidence-scope"><span class="notice-icon" aria-hidden="true">i</span><p><strong>Evidence boundary:</strong> Row counts, samples, country distributions, and output counts above are derived from supplied files. Architecture and score claims are attributed to the supplied methodology. Missing logs and test labels are not inferred or fabricated.</p></div>
+      </section>
+
+      <section class="tab-panel is-hidden" id="panel-pipeline" role="tabpanel" aria-labelledby="tab-pipeline" hidden>
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">DOCUMENTED METHOD / REPORTED RESULTS</div>
+            <h2>From raw records to a decision</h2>
+          </div>
+          <div class="reported-tag"><span>↗</span> Reported in submission methodology</div>
+        </div>
+
+        <div class="metric-grid">
+          <article class="metric-card metric-primary">
+            <div class="metric-label">PUBLIC LEADERBOARD</div>
+            <div class="metric-value">0.968</div>
+            <div class="metric-caption">Macro F<sub>0.5</sub> · reported score</div>
+            <div class="metric-foot"><span class="metric-marker"></span> precision-weighted evaluation</div>
+          </article>
+          <article class="metric-card">
+            <div class="metric-label">HOLDOUT</div>
+            <div class="metric-value">0.980<span class="metric-error"> ± 0.0003</span></div>
+            <div class="metric-caption">Macro F<sub>0.5</sub> · 100K S1 records</div>
+            <div class="metric-foot">Report-only split; not used for choices</div>
+          </article>
+          <article class="metric-card">
+            <div class="metric-label">CANDIDATE RETRIEVAL</div>
+            <div class="metric-value">97.2<span class="metric-unit">%</span></div>
+            <div class="metric-caption">Blocking recall on a 50K VAL study</div>
+            <div class="metric-foot">About 49.7 candidates per S1</div>
+          </article>
+        </div>
+
+        <div class="evaluation-row">
+          <article class="surface country-performance">
+            <div class="surface-heading">
+              <div><div class="section-kicker">HOLDOUT BY COUNTRY</div><h3>Transfer across markets</h3></div>
+              <span class="small-tag">Reported</span>
+            </div>
+            <div class="country-score">
+              <div class="country-score-head"><span>United States</span><strong>0.985</strong></div>
+              <div class="score-track"><span style="width:98.5%"></span></div>
+            </div>
+            <div class="country-score">
+              <div class="country-score-head"><span>India</span><strong>0.972</strong></div>
+              <div class="score-track"><span style="width:97.2%"></span></div>
+            </div>
+            <div class="country-score country-score-muted">
+              <div class="country-score-head"><span>France <em>· unseen in training</em></span><strong>≈0.911</strong></div>
+              <div class="score-track"><span style="width:91.1%"></span></div>
+              <p>Implied from the public score and country weights; France has no labels, so this is not a measured holdout result.</p>
+            </div>
+          </article>
+          <article class="surface metric-explainer">
+            <div class="section-kicker">WHY F<sub>0.5</sub>?</div>
+            <h3>Be confident before linking.</h3>
+            <p>F<sub>0.5</sub> weights precision more heavily than recall. A false merge is costly, and a real singleton should stay unmatched.</p>
+            <div class="formula">F<sub>0.5</sub> = 1.25 × <span>precision × recall</span> / (0.25 × precision + recall)</div>
+            <div class="singleton-callout"><span class="singleton-mark">∅</span><span><strong>Singleton rule</strong><br />No true links + empty prediction = 1.0; emitting a link = 0.0 for that record.</span></div>
+          </article>
+        </div>
+
+        <div class="architecture-heading">
+          <div><div class="section-kicker">THE DOCUMENTED CASCADE</div><h3>Eight stages. One precision-first decision.</h3></div>
+          <p>Open each stage to see its role and the implementation details described in the submission.</p>
+        </div>
+        <div class="pipeline-grid">
+          <details class="stage-card" open>
+            <summary><span class="stage-index">S0</span><span class="stage-title">Normalize</span><span class="stage-chevron">+</span></summary>
+            <div class="stage-body"><p>Normalize names and addresses before comparing them. Script detection, Indic-to-Latin transliteration, accent folding, legal suffix removal, street/state variants, and address-number extraction reduce surface noise.</p><div class="stage-tags"><span>Transliteration</span><span>Suffix rules</span><span>Address tokens</span></div></div>
+          </details>
+          <details class="stage-card">
+            <summary><span class="stage-index">S1</span><span class="stage-title">Split &amp; label</span><span class="stage-chevron">+</span></summary>
+            <div class="stage-body"><p>Ground-truth pairs are partitioned into TRAIN, early stopping, validation, and a report-only holdout. The heldout set is scored after choices are fixed.</p><div class="stage-tags"><span>Group-aware splits</span><span>Country strata</span><span>Holdout discipline</span></div></div>
+          </details>
+          <details class="stage-card">
+            <summary><span class="stage-index">S2</span><span class="stage-title">Retrieve candidates</span><span class="stage-chevron">+</span></summary>
+            <div class="stage-body"><p>Per-country IDF-weighted sparse top-k retrieval combines word tokens from name + address with consonant-skeleton character 3-grams anchored by address tokens. The union is ordered and capped at 50 candidates per S1.</p><div class="stage-tags"><span>W_all · top 40</span><span>C_all · top 40</span><span>Recall ceiling</span></div></div>
+          </details>
+          <details class="stage-card">
+            <summary><span class="stage-index">S3</span><span class="stage-title">Build pair signals</span><span class="stage-chevron">+</span></summary>
+            <div class="stage-body"><p>Each surviving pair gets 53 features covering name, address, numbers, scripts, blocking ranks, and competition. Reverse-competition features capture how strongly another S1 claims the same pool record.</p><div class="stage-tags"><span>53 features</span><span>Address + name</span><span>Reverse competition</span></div></div>
+          </details>
+          <details class="stage-card">
+            <summary><span class="stage-index">S4</span><span class="stage-title">Stage-1 score</span><span class="stage-chevron">+</span></summary>
+            <div class="stage-body"><p>A GPU XGBoost classifier scores candidates using the 53 pair features. The documented fit used depth 8, learning rate 0.05, and early stopping.</p><div class="stage-tags"><span>XGBoost · GPU</span><span>53 features</span><span>Stage-1 scorer</span></div></div>
+          </details>
+          <details class="stage-card">
+            <summary><span class="stage-index">S4x</span><span class="stage-title">Rerank uncertain pairs</span><span class="stage-chevron">+</span></summary>
+            <div class="stage-body"><p>The fine-tuned multilingual BGE cross-encoder rescans only the stage-1 probability band [0.002, 0.998]. A logistic combiner joins the reranker and XGBoost signals.</p><div class="stage-tags"><span>BGE reranker</span><span>Uncertain band</span><span>Logistic combiner</span></div></div>
+          </details>
+          <details class="stage-card">
+            <summary><span class="stage-index">S5</span><span class="stage-title">Run test inference</span><span class="stage-chevron">+</span></summary>
+            <div class="stage-body"><p>Test candidates pass through the trained first-stage scorer, reranker band, and fitted combiner. These scored pairs are passed to the final context-aware stage.</p><div class="stage-tags"><span>Test candidates</span><span>Combined scores</span><span>Offline inference</span></div></div>
+          </details>
+          <details class="stage-card">
+            <summary><span class="stage-index">S6</span><span class="stage-title">Finalize selected links</span><span class="stage-chevron">+</span></summary>
+            <div class="stage-body"><p>A CPU LightGBM stage adds candidate-group context and sibling evidence. The threshold is selected on validation by exact macro F<sub>0.5</sub> (reported t = 0.71); a one-to-one pool-side pass is applied before final TSVs are written.</p><div class="stage-tags"><span>LightGBM · CPU</span><span>Threshold t = 0.71</span><span>Injective pass</span></div></div>
+          </details>
+        </div>
+
+        <div class="challenges-heading">
+          <div><div class="section-kicker">WHAT MAKES THIS HARD</div><h3>Failure modes the pipeline has to manage</h3></div>
+        </div>
+        <div class="challenge-grid">
+          <article class="challenge-card"><span class="challenge-number">01</span><h4>Look-alike branches</h4><p>Generic chain names and nearby branches can share a name or street. Address overlap alone is not enough evidence to merge.</p><span class="challenge-type">FALSE POSITIVE RISK</span></article>
+          <article class="challenge-card"><span class="challenge-number">02</span><h4>Names that drift</h4><p>Typos, transliteration, renames, and script changes can hide a real pair before the matcher ever sees it.</p><span class="challenge-type">RETRIEVAL MISS</span></article>
+          <article class="challenge-card"><span class="challenge-number">03</span><h4>Empty addresses</h4><p>Missing address details make a repeated business name ambiguous; common tokens can flood a candidate pool.</p><span class="challenge-type">AMBIGUOUS EVIDENCE</span></article>
+          <article class="challenge-card"><span class="challenge-number">04</span><h4>An unseen country</h4><p>France has no training labels. The methodology treats country as an open set and reports its estimate as implied, not measured.</p><span class="challenge-type">DOMAIN SHIFT</span></article>
+        </div>
+        <div class="method-note"><span class="notice-icon" aria-hidden="true">i</span><p><strong>Scope note:</strong> Scores and pipeline details above are reported in the supplied methodology. This frontend neither verifies those metrics independently nor executes the training or inference code.</p></div>
+      </section>
+    </main>
+
+    <footer class="footer"><span>ENTITY / STUDIO</span><span>BUSINESS ENTITY RESOLUTION · ARTIFACT VIEWER</span></footer>
+  </body>
+</html>

@@ -1,0 +1,1181 @@
+{
+  "generatedFrom": "Root-level compressed challenge TSV artifacts",
+  "sampleMethod": "Deterministic reservoir samples; seed 20261210; up to 5 rows per country and source.",
+  "datasets": [
+    {
+      "key": "train_source1",
+      "file": "train_source1.tsv.gz",
+      "split": "Training",
+      "source": "S1",
+      "rowCount": 2206821,
+      "countryCounts": {
+        "India": 883188,
+        "US": 1323633
+      },
+      "missingName": 0,
+      "missingAddress": 0,
+      "sampleRows": [
+        {
+          "id": "S1-139758828",
+          "name": "Mumbai Steels Private Limited",
+          "address": "Mumbai, Mumbai City, 19Th Floor, Tower 8, L&T Emerald Isle Saki Vihar Road, Powai, Flat No 1901, Maharashtra",
+          "country": "India"
+        },
+        {
+          "id": "S1-350930644",
+          "name": "Sun Food Pvt Ltd",
+          "address": "Floor-Grd, Plot-173 B, Noorani Chawl, Maulana Azad Road, Madanpura, Mumbai Cen, Tral, Mumbai, Mumbai City, Maharashtra",
+          "country": "India"
+        },
+        {
+          "id": "S1-966863956",
+          "name": "Metal Public School",
+          "address": "No.154, Rangarajapuram Mainroad, Kodambakkam, Madras, Tamilnadu, Tamil Nadu",
+          "country": "India"
+        },
+        {
+          "id": "S1-975022061",
+          "name": "Dasha Friends Private Limited",
+          "address": "A/604, Ganesh Darshan Chs, Sarvodaya Paradise, Behind Balaji Hospital, Mira Road (East), Thane, Maharashtra",
+          "country": "India"
+        },
+        {
+          "id": "S1-686227901",
+          "name": "Sree Infotech Private Limited",
+          "address": "C 21 Lower Ground Floor Panchsheel Enclave, New Delhi, South Delhi, Delhi",
+          "country": "India"
+        },
+        {
+          "id": "S1-178736589",
+          "name": "Community Center",
+          "address": "14 Cedar Court, CT, Unit Unit K, East Haven",
+          "country": "US"
+        },
+        {
+          "id": "S1-954427757",
+          "name": "Schwinn Delta Polska Inc",
+          "address": "406 2nd Avenue, Dyersville, IA",
+          "country": "US"
+        },
+        {
+          "id": "S1-328167539",
+          "name": "Lester Sterling Manufacturing LLC",
+          "address": "2525 Verde Drive, Burleson, TX",
+          "country": "US"
+        },
+        {
+          "id": "S1-569668238",
+          "name": "Martinez Strategic Fifth",
+          "address": "385 Berkshire Road, Southbury, CT",
+          "country": "US"
+        },
+        {
+          "id": "S1-366351166",
+          "name": "Oreilly Diamond Multimedia LLC",
+          "address": "210 Shelf Rock Road, Georgetown, TX",
+          "country": "US"
+        }
+      ]
+    },
+    {
+      "key": "train_source2",
+      "file": "train_source2.tsv.gz",
+      "split": "Training",
+      "source": "S2",
+      "rowCount": 5034616,
+      "countryCounts": {
+        "India": 2017799,
+        "US": 3016817
+      },
+      "missingName": 0,
+      "missingAddress": 168967,
+      "sampleRows": [
+        {
+          "id": "S2-919788829",
+          "name": "India Gaurav Finance Private Ltd",
+          "address": "",
+          "country": "India"
+        },
+        {
+          "id": "S2-225794321",
+          "name": "HYDERABAD ORGANIC LIMITED [CENTER]",
+          "address": "తెలంగాణ, 8-2-293/K/109- A, PHASE - 3 KAMALAPURI COLONY, HYDERABAD",
+          "country": "India"
+        },
+        {
+          "id": "S2-150716346",
+          "name": "hrtechnologies.com",
+          "address": "POONA, BLD-B FL-23 SURYAKIRAN PARK F C ROAD SHIVAJINAGAR, PUNE, Maharashtra",
+          "country": "India"
+        },
+        {
+          "id": "S2-329099382",
+          "name": "chits industries limited",
+          "address": "HOUSE NO-231 KH. NO.-24/19 4ND FLOOR MADANPUR DABAS BLK-C MEER VIHAR, DELHI, Delhi",
+          "country": "India"
+        },
+        {
+          "id": "S2-361882622",
+          "name": "Akra Promoting Private Limited",
+          "address": "SHIVKRUPA KADAM WAKVASTI, TAL. HAVELI, DIST- PUNE, PUNE, Maharashtra",
+          "country": "India"
+        },
+        {
+          "id": "S2-343014764",
+          "name": "Kreifels, Pinkus & Matthews P.L.L.C.",
+          "address": "10621. SPARROW CIR, LOUISVILLE, KY",
+          "country": "US"
+        },
+        {
+          "id": "S2-772285301",
+          "name": "unifiedconsumerbrands.com",
+          "address": "48 EADIE PLACE, STATEN ISLAND, NY",
+          "country": "US"
+        },
+        {
+          "id": "S2-622844634",
+          "name": "EYE SPECIALISTS LP",
+          "address": "32 FEDERAL ST, BLACKSTONE, MA",
+          "country": "US"
+        },
+        {
+          "id": "S2-372562361",
+          "name": "Secure Aerospace Wórldwide",
+          "address": "FORT WORTH, TX, 201 NORMA STREET",
+          "country": "US"
+        },
+        {
+          "id": "S2-181434008",
+          "name": "VARGAS, JOHNSON + SWANNER [L.L.C.]",
+          "address": "##50 Wendell Ln, CLANCY, MT",
+          "country": "US"
+        }
+      ]
+    },
+    {
+      "key": "train_source3",
+      "file": "train_source3.tsv.gz",
+      "split": "Training",
+      "source": "S3",
+      "rowCount": 5285603,
+      "countryCounts": {
+        "India": 2115547,
+        "US": 3170056
+      },
+      "missingName": 0,
+      "missingAddress": 175916,
+      "sampleRows": [
+        {
+          "id": "S3-817605228",
+          "name": "Acp Solutions Pvt",
+          "address": "Krm Centre, 9Th Floor, East Wing, No.2, Harrington Road, Chetpet, Chennai, TN",
+          "country": "India"
+        },
+        {
+          "id": "S3-968403824",
+          "name": "The Rudra Telecom Public Limited | www.therudra.com",
+          "address": "Gurukripa Complex Lasturba Hsg Society S No 39/2, Pune, MH, 8",
+          "country": "India"
+        },
+        {
+          "id": "S3-360420801",
+          "name": "Jsb Ventures Pvt-Ltd",
+          "address": "10 Parishram Soceitysubhanpura, Baroda, Vadodara, GJ",
+          "country": "India"
+        },
+        {
+          "id": "S3-644179064",
+          "name": "YY Stonex",
+          "address": "H. No. 420, A/p - Nadoli, Patan, Satara, MH",
+          "country": "India"
+        },
+        {
+          "id": "S3-56660319",
+          "name": "Sai & Brothers",
+          "address": "C/o Meena Devi, Ghaziabad, UP",
+          "country": "India"
+        },
+        {
+          "id": "S3-923737865",
+          "name": "Anchor Custom Rexffrd",
+          "address": "606 19th Avenue, Eldora, Iowa",
+          "country": "US"
+        },
+        {
+          "id": "S3-113226783",
+          "name": "First Engineering Technologies LLC",
+          "address": "2034 Hackberry Road, N/A, Essex, Maryland",
+          "country": "US"
+        },
+        {
+          "id": "S3-267339842",
+          "name": "Vasquez Healthcare LLC",
+          "address": "##11546 Barber Rd, Booneville Towwnship, Arkansas",
+          "country": "US"
+        },
+        {
+          "id": "S3-802816587",
+          "name": "Lyryn LLC [Services]",
+          "address": "212 Bingham Street, Greensobro, North Carolina",
+          "country": "US"
+        },
+        {
+          "id": "S3-671909876",
+          "name": "Rev Ít Book Up Store",
+          "address": "949 Curtis Street, PO Box 2617, Toledo, Ohio",
+          "country": "US"
+        }
+      ]
+    },
+    {
+      "key": "test_source1",
+      "file": "test_source1.tsv.gz",
+      "split": "Test",
+      "source": "S1",
+      "rowCount": 1732544,
+      "countryCounts": {
+        "France": 259452,
+        "India": 809986,
+        "US": 663106
+      },
+      "missingName": 0,
+      "missingAddress": 0,
+      "sampleRows": [
+        {
+          "id": "S1-981365165",
+          "name": "Tricycle Conseil (France) SARL",
+          "address": "16 Rue du Docteur Defossez, Tourcoing, Hauts-de-France",
+          "country": "France"
+        },
+        {
+          "id": "S1-293222082",
+          "name": "Lille Club SAS",
+          "address": "19 Rue René Bodèle, Lille, Hauts-de-France",
+          "country": "France"
+        },
+        {
+          "id": "S1-23388770",
+          "name": "École primaire Sainte Drag",
+          "address": "3 bis Rue du Pradas, Mérignac, Nouvelle-Aquitaine",
+          "country": "France"
+        },
+        {
+          "id": "S1-749110561",
+          "name": "An Maison EURL",
+          "address": "6 Rue René Dumont, Nantes, Pays de la Loire",
+          "country": "France"
+        },
+        {
+          "id": "S1-705609995",
+          "name": "Foot Comite SARL",
+          "address": "Hauts-de-France, 1082 Grande Rue du Petit Courgain, Calais",
+          "country": "France"
+        },
+        {
+          "id": "S1-621509032",
+          "name": "Trishakti Services Private Limited",
+          "address": "House No. 64, Suncity Colony, Chhatarpur, Madhya Pradesh",
+          "country": "India"
+        },
+        {
+          "id": "S1-515935942",
+          "name": "Unicorp Services Private Limited",
+          "address": "C/O Yaqoob Haji, Chattumukkil House 12/140/P, Chattumukkil Complex, Chembra Ro, Ad, Tanalur, Tirur, Malappuram, Malapuram, Kerala",
+          "country": "India"
+        },
+        {
+          "id": "S1-163788385",
+          "name": "Indian Healthcare Private Limited",
+          "address": "8-2-629/K, Plot No 1 Banjara Hills, Hyderabad, Telangana",
+          "country": "India"
+        },
+        {
+          "id": "S1-198918886",
+          "name": "Alba Event Corp",
+          "address": "Khewat No 324 Khatoni No, 436 Khasrano 29/14/2 15/3, Ballabgarh, Faridabad, Haryana",
+          "country": "India"
+        },
+        {
+          "id": "S1-510798979",
+          "name": "Homecare Liability Limited",
+          "address": "Building No.40/9192 Cannon Terrace, Doraiswamy Iyer Road, Ernakulam, Kerala",
+          "country": "India"
+        },
+        {
+          "id": "S1-217159340",
+          "name": "Tan Reliable Vii, LLC",
+          "address": "933 Madison Avenue, Bridgeport, CT",
+          "country": "US"
+        },
+        {
+          "id": "S1-485474104",
+          "name": "Cous Token",
+          "address": "3608 900, Royal Center, IN",
+          "country": "US"
+        },
+        {
+          "id": "S1-986105135",
+          "name": "Reliable Transit Innovations",
+          "address": "Kernersville, NC, 3183 Thelbe Lane",
+          "country": "US"
+        },
+        {
+          "id": "S1-614143837",
+          "name": "Green Bridge LLC",
+          "address": "Newark, 537 Stanton Christiana Road, DE, Unit UNIT 207",
+          "country": "US"
+        },
+        {
+          "id": "S1-857335513",
+          "name": "Y & D Copper Co",
+          "address": "44 Dayton Hill Road, Granville, NY",
+          "country": "US"
+        }
+      ]
+    },
+    {
+      "key": "test_source2",
+      "file": "test_source2.tsv.gz",
+      "split": "Test",
+      "source": "S2",
+      "rowCount": 4887273,
+      "countryCounts": {
+        "France": 703378,
+        "India": 2312565,
+        "US": 1871330
+      },
+      "missingName": 0,
+      "missingAddress": 129408,
+      "sampleRows": [
+        {
+          "id": "S2-167151851",
+          "name": "EHPAD PARTAGE ET FILS",
+          "address": "22 AV LOUIS BARTHOU, BORDEAUX, Nouvelle-Aquitaine",
+          "country": "France"
+        },
+        {
+          "id": "S2-151936348",
+          "name": "cent maison (france) sas",
+          "address": "NO. 21 RUE DES THUYAS, LÈGE-CAP-FERRET, Gironde",
+          "country": "France"
+        },
+        {
+          "id": "S2-501674724",
+          "name": "Thalassa Comite France",
+          "address": "10 R CAPITAINE RUFFIN, BORDEAUX, Gironde",
+          "country": "France"
+        },
+        {
+          "id": "S2-758370742",
+          "name": "Johanna  Culiueillnle",
+          "address": "46 RUE JDAN LAVIGNE CAZAUX, LA TESTE-DE-BUCH, Nouvelle-Aquitaine",
+          "country": "France"
+        },
+        {
+          "id": "S2-46334242",
+          "name": "[SARL] Maison Deleves",
+          "address": "121 R DES PAVILLONS, Nantes, Pays de la Loire",
+          "country": "France"
+        },
+        {
+          "id": "S2-389674077",
+          "name": "Dr Toucan  Technologies Private",
+          "address": "NO 53 C/O ASHOK KUMAR SHRI, KRISHNA, SHIVPURIA MANDI, KALAPIPAL, Madhya Pradesh",
+          "country": "India"
+        },
+        {
+          "id": "S2-713257332",
+          "name": "স্মার্ট এস্টেট",
+          "address": "H.NO 399 BL-A, KOLKATA, HOWRAH, পশ্চিমবঙ্গ",
+          "country": "India"
+        },
+        {
+          "id": "S2-401962585",
+          "name": "Heights Homes Public Limited",
+          "address": "NO 42 C/O MR. VIPIN GAWANDE S/O NAMDEVGAWANDE, H.NO-14 KHANDWE MOHALLA TAKIES MOHALLA, ATHNAIR, Madhya Pradesh",
+          "country": "India"
+        },
+        {
+          "id": "S2-868844541",
+          "name": "Sp Panel of Kándivali East Private Limited",
+          "address": "1ST FLOOR, VISHNU SHIVAM MALL, CTS NO 792/1 792/2, THAKUR VILLAGE, KANDIVALI EAST, महाराष्ट्र",
+          "country": "India"
+        },
+        {
+          "id": "S2-810274499",
+          "name": "M/s vidishapolyurethane.com",
+          "address": "HQ 8-27, B-660, SUSHANT LOK, PHASE 1, SECTOR 27, GALLERIA DLF-IV, Haryana",
+          "country": "India"
+        },
+        {
+          "id": "S2-229130560",
+          "name": "Zephyr Nrexagmera PLLC",
+          "address": "50 RIFLEMEN LANE, null, WINCHESTER CITY, VA",
+          "country": "US"
+        },
+        {
+          "id": "S2-791014705",
+          "name": "T R Robinson Oxfoedr Inc.",
+          "address": "2007 ESTELLE AVE, WICHITA, KS",
+          "country": "US"
+        },
+        {
+          "id": "S2-404581050",
+          "name": "Nesoft United Nippon Corp",
+          "address": "HOOUSTON, TX, 8558 SPRING GREEN DRIVE",
+          "country": "US"
+        },
+        {
+          "id": "S2-902562618",
+          "name": "Pediatric Care",
+          "address": "9889 2131 WAY, FOSS, OK",
+          "country": "US"
+        },
+        {
+          "id": "S2-42820679",
+          "name": "[LLC] S/O BETTER OF SCOTTSDALE SOUTHSIDE",
+          "address": "10024 FRIESS DRIVE, SCOTTSDALE, AZ",
+          "country": "US"
+        }
+      ]
+    },
+    {
+      "key": "test_source3",
+      "file": "test_source3.tsv.gz",
+      "split": "Test",
+      "source": "S3",
+      "rowCount": 5082316,
+      "countryCounts": {
+        "France": 731615,
+        "India": 2405000,
+        "US": 1945701
+      },
+      "missingName": 0,
+      "missingAddress": 136098,
+      "sampleRows": [
+        {
+          "id": "S3-194286581",
+          "name": "Privée Compagnie S.A.S.",
+          "address": "Nº 25 Av De Villemejan, Pessac, Gironde",
+          "country": "France"
+        },
+        {
+          "id": "S3-889537156",
+          "name": "Saesat-& Frères SA",
+          "address": "10 Bis Rue Felix Menetrier, Nantes, Loire-Atlantique",
+          "country": "France"
+        },
+        {
+          "id": "S3-555669473",
+          "name": "Calvisson Unite Développement  SCI Groupe",
+          "address": "42 R Des Faures, Bordeaux, Nouvelle-Aquitaine",
+          "country": "France"
+        },
+        {
+          "id": "S3-96008383",
+          "name": "Communale Anciens Eurl",
+          "address": "Lille, Hauts-de-France, 30 Rue Jules Berton",
+          "country": "France"
+        },
+        {
+          "id": "S3-596616489",
+          "name": "KC",
+          "address": "1 Rue Loavers, Calais",
+          "country": "France"
+        },
+        {
+          "id": "S3-606884253",
+          "name": "Gurgaon Mining Private",
+          "address": "Unit No. 442-43, Tower B3, 4Th Floor, Spaze I - Tech Park, Sohna Road, Sector 49, Gurgaon, Gurgaon, HR",
+          "country": "India"
+        },
+        {
+          "id": "S3-999681204",
+          "name": "Club Ventures (India) Private",
+          "address": "S/o. Late Partha Sarathi Sama Santashree Pally, Parganas North, Barrackpore, WB",
+          "country": "India"
+        },
+        {
+          "id": "S3-528256716",
+          "name": "Dynamic Bombay Global Public Limited",
+          "address": "No. 37/3, First Floor Padmavathiyar Road, Gopalapuram, Chennai, தமிழ்நாடு",
+          "country": "India"
+        },
+        {
+          "id": "S3-315843038",
+          "name": "Amar  & [Co]",
+          "address": "4916, Plot No-79, S/f Pvt, No-308-308-a Ansari Road, Central Delhi, New Delhi, DL",
+          "country": "India"
+        },
+        {
+          "id": "S3-165518533",
+          "name": "Baba Anand Hea1thcare Private Limited",
+          "address": "Block A-67 Sidharth Compound. Gadarwara, Narsingpur, Narasinghpur, मध्य प्रदेश",
+          "country": "India"
+        },
+        {
+          "id": "S3-469252446",
+          "name": "Better-Grade LLC",
+          "address": "##615 Adams Street, Moscow, Idaho",
+          "country": "US"
+        },
+        {
+          "id": "S3-946874037",
+          "name": "Services Bay Pioneer Auto Holdings",
+          "address": "Maryland, Unit 204, 8029 Ritchie Hwy, Pasadena",
+          "country": "US"
+        },
+        {
+          "id": "S3-902230576",
+          "name": "raddatz cola partners",
+          "address": "5992 Taft Road, Duluht Township, Minnesota",
+          "country": "US"
+        },
+        {
+          "id": "S3-180258806",
+          "name": "Education  Services",
+          "address": "2417 144th Street, Lubbock, Texas",
+          "country": "US"
+        },
+        {
+          "id": "S3-159720384",
+          "name": "ERB-Inc Partners",
+          "address": "1886 400, ORME, Utah",
+          "country": "US"
+        }
+      ]
+    }
+  ],
+  "groundTruth": {
+    "file": "train_ground_truth.tsv.gz",
+    "rowCount": 2206821,
+    "linkCount": 7638365,
+    "outcomeCounts": {
+      "zero": 123247,
+      "one": 119157,
+      "many": 1964417
+    },
+    "sampleRows": [
+      {
+        "outcome": "zero",
+        "id": "S1-974712465",
+        "matchedIds": [],
+        "source1": {
+          "id": "S1-974712465",
+          "name": "Animal Welfare Foundation",
+          "address": "1023 Miller Road, Bloomfield, IN",
+          "country": "US"
+        },
+        "matchedRecords": []
+      },
+      {
+        "outcome": "zero",
+        "id": "S1-260307157",
+        "matchedIds": [],
+        "source1": {
+          "id": "S1-260307157",
+          "name": "Lantern Studios",
+          "address": "1032 Waverly Street, Tarrant, AL",
+          "country": "US"
+        },
+        "matchedRecords": []
+      },
+      {
+        "outcome": "zero",
+        "id": "S1-255902696",
+        "matchedIds": [],
+        "source1": {
+          "id": "S1-255902696",
+          "name": "Prairie Central, Inc",
+          "address": "99 Horseshoe Circle, Warwick, MD",
+          "country": "US"
+        },
+        "matchedRecords": []
+      },
+      {
+        "outcome": "zero",
+        "id": "S1-943655105",
+        "matchedIds": [],
+        "source1": {
+          "id": "S1-943655105",
+          "name": "Prairie Institute",
+          "address": "10003 Cheryl Street, Manvel, TX",
+          "country": "US"
+        },
+        "matchedRecords": []
+      },
+      {
+        "outcome": "zero",
+        "id": "S1-444245357",
+        "matchedIds": [],
+        "source1": {
+          "id": "S1-444245357",
+          "name": "Jai Marketing Private Limited",
+          "address": "Bangalore, Karnataka, Bangalore, Hoysala Apartments, # 6 Cunningham Crescent, Millers Tank Bund Ro, Ad, # 608",
+          "country": "India"
+        },
+        "matchedRecords": []
+      },
+      {
+        "outcome": "zero",
+        "id": "S1-921759652",
+        "matchedIds": [],
+        "source1": {
+          "id": "S1-921759652",
+          "name": "Peridial Asia LLC",
+          "address": "151 Surfside Plaza, Staten Island, NY",
+          "country": "US"
+        },
+        "matchedRecords": []
+      },
+      {
+        "outcome": "zero",
+        "id": "S1-405106989",
+        "matchedIds": [],
+        "source1": {
+          "id": "S1-405106989",
+          "name": "HOP Choice Group",
+          "address": "3 Harding Court, Middletown, DE",
+          "country": "US"
+        },
+        "matchedRecords": []
+      },
+      {
+        "outcome": "zero",
+        "id": "S1-334044830",
+        "matchedIds": [],
+        "source1": {
+          "id": "S1-334044830",
+          "name": "Northern Tribeca",
+          "address": "300 Locust Street, Fort Branch, IN",
+          "country": "US"
+        },
+        "matchedRecords": []
+      },
+      {
+        "outcome": "one",
+        "id": "S1-664449245",
+        "matchedIds": [
+          "S2-347396633"
+        ],
+        "source1": {
+          "id": "S1-664449245",
+          "name": "Wright Partners",
+          "address": "540 Highland View Drive, Ofallon, IL",
+          "country": "US"
+        },
+        "matchedRecords": [
+          {
+            "id": "S2-347396633",
+            "name": "Wright Partners Inc",
+            "address": "540 1/2 HIGHLAND VIEW DRIVE, OFALLON, IL",
+            "country": "US"
+          }
+        ]
+      },
+      {
+        "outcome": "one",
+        "id": "S1-4262053",
+        "matchedIds": [
+          "S2-120103883"
+        ],
+        "source1": {
+          "id": "S1-4262053",
+          "name": "Zesonva Internet P.C.",
+          "address": "105 Union Street, Sumner, IA",
+          "country": "US"
+        },
+        "matchedRecords": [
+          {
+            "id": "S2-120103883",
+            "name": "Zesonva Idndnrte P.C.",
+            "address": "105 UNION ST, SUMNER, IA",
+            "country": "US"
+          }
+        ]
+      },
+      {
+        "outcome": "one",
+        "id": "S1-255002446",
+        "matchedIds": [
+          "S2-113686468"
+        ],
+        "source1": {
+          "id": "S1-255002446",
+          "name": "Zenith",
+          "address": "9049 Brian Way Circle, Fort Worth, TX",
+          "country": "US"
+        },
+        "matchedRecords": [
+          {
+            "id": "S2-113686468",
+            "name": "Zenith Partners",
+            "address": "9049B BRIAN WAY CIRCLE, FTT. WORTH, TX",
+            "country": "US"
+          }
+        ]
+      },
+      {
+        "outcome": "one",
+        "id": "S1-286165248",
+        "matchedIds": [
+          "S2-685876360"
+        ],
+        "source1": {
+          "id": "S1-286165248",
+          "name": "Nevarez Egh Partners",
+          "address": "Kansas City, MO, 3605 58th Terrace",
+          "country": "US"
+        },
+        "matchedRecords": [
+          {
+            "id": "S2-685876360",
+            "name": "Nevarez Egh Partners  Inc",
+            "address": "3605-D 58TH TERRACE, KANSAS CITY CDP, MO",
+            "country": "US"
+          }
+        ]
+      },
+      {
+        "outcome": "one",
+        "id": "S1-740538930",
+        "matchedIds": [
+          "S2-756246890"
+        ],
+        "source1": {
+          "id": "S1-740538930",
+          "name": "Dhan Agro (India) Limited",
+          "address": "Outer Ring Road, Nagavara, Bangalore, Karnataka",
+          "country": "India"
+        },
+        "matchedRecords": [
+          {
+            "id": "S2-756246890",
+            "name": "Límited Dhan Agro (India)",
+            "address": "OUTER RING ROAD, BENGALURU, BANGALORE, Karnataka",
+            "country": "India"
+          }
+        ]
+      },
+      {
+        "outcome": "one",
+        "id": "S1-901341001",
+        "matchedIds": [
+          "S3-977252300"
+        ],
+        "source1": {
+          "id": "S1-901341001",
+          "name": "SM Summit Motors",
+          "address": "IL, Grayslake, 388 Kerry Way",
+          "country": "US"
+        },
+        "matchedRecords": [
+          {
+            "id": "S3-977252300",
+            "name": "SM Summit",
+            "address": "388 1/2 Kerry Way, Garyslake, Illinois",
+            "country": "US"
+          }
+        ]
+      },
+      {
+        "outcome": "one",
+        "id": "S1-196896192",
+        "matchedIds": [
+          "S3-673243313"
+        ],
+        "source1": {
+          "id": "S1-196896192",
+          "name": "Perfect Media Limited",
+          "address": "D - 680, C.R. Park, New Delhi, South Delhi, Delhi",
+          "country": "India"
+        },
+        "matchedRecords": [
+          {
+            "id": "S3-673243313",
+            "name": "परफेक्ट मीडिया लिमिटेड",
+            "address": "D - 680, Greater Noida, South Delhi, DL",
+            "country": "India"
+          }
+        ]
+      },
+      {
+        "outcome": "one",
+        "id": "S1-31327493",
+        "matchedIds": [
+          "S2-307188381"
+        ],
+        "source1": {
+          "id": "S1-31327493",
+          "name": "Greenforce Charitable Trust",
+          "address": "Flatno, A/1104, Evasn7, 8, 9Siddharth Nagar Nearramnadihighway, Bavdhanbk, Pune, Maharashtra",
+          "country": "India"
+        },
+        "matchedRecords": [
+          {
+            "id": "S2-307188381",
+            "name": "Mr Greenforce Charitable [Service]",
+            "address": "FLATNO, A/1104, EVASN7, 8, 9SIDDHARTH NAGAR NEARRAMNADIHIGHWAY, BAVDHANBK, PUNE, NULL, Maharashtra",
+            "country": "India"
+          }
+        ]
+      },
+      {
+        "outcome": "many",
+        "id": "S1-44456873",
+        "matchedIds": [
+          "S2-670328336",
+          "S3-530286746",
+          "S3-815373442"
+        ],
+        "source1": {
+          "id": "S1-44456873",
+          "name": "Straight Edge Bakery",
+          "address": "City Of Sturgeon Bay, WI, 507 Compass Street",
+          "country": "US"
+        },
+        "matchedRecords": [
+          {
+            "id": "S2-670328336",
+            "name": "STRAIGHT EDGE BAKERY",
+            "address": "507 COMPSS ST, PO BOX 4058, CITY OF STURGEON BAY, WI",
+            "country": "US"
+          },
+          {
+            "id": "S3-530286746",
+            "name": "Straight Edge Bakery Inc",
+            "address": "Wisconsin, City Of Sturgeon Bay, NULL, 07 Compass Street",
+            "country": "US"
+          },
+          {
+            "id": "S3-815373442",
+            "name": "Straight  Edge Bakery",
+            "address": "07 Compass St, NULL, City Of Sturgeon Bay, Wisconsin",
+            "country": "US"
+          }
+        ]
+      },
+      {
+        "outcome": "many",
+        "id": "S1-209570672",
+        "matchedIds": [
+          "S2-159318416",
+          "S2-119183688",
+          "S2-516123656",
+          "S2-658724229",
+          "S3-77161690"
+        ],
+        "source1": {
+          "id": "S1-209570672",
+          "name": "I W Terry Target",
+          "address": "324 Lake Shore Drive, Munford, TN",
+          "country": "US"
+        },
+        "matchedRecords": [
+          {
+            "id": "S2-159318416",
+            "name": "I W (Target) Terry",
+            "address": "324 LAKE SHORE DR, MUNFRD, TN",
+            "country": "US"
+          },
+          {
+            "id": "S2-119183688",
+            "name": "I W Terry Target Ltd",
+            "address": "324 LAKE SHORE DRIVE, MUNFRD, TN",
+            "country": "US"
+          },
+          {
+            "id": "S2-516123656",
+            "name": "I W TERRY",
+            "address": "324 LAKE SHORE DR, MUNFRD, TN",
+            "country": "US"
+          },
+          {
+            "id": "S2-658724229",
+            "name": "I W Terry  Tart",
+            "address": "324 LAKE SHORE DR, MUNFRD, TN",
+            "country": "US"
+          },
+          {
+            "id": "S3-77161690",
+            "name": "I W Terry Target LLC",
+            "address": "324-326 Lake Shore Drive, Munford, Tennessee",
+            "country": "US"
+          }
+        ]
+      },
+      {
+        "outcome": "many",
+        "id": "S1-681062862",
+        "matchedIds": [
+          "S2-370260477",
+          "S3-534885524",
+          "S3-915898701"
+        ],
+        "source1": {
+          "id": "S1-681062862",
+          "name": "Dawson Lincoln LLC",
+          "address": "130 Dewey Road, Pangburn, AR",
+          "country": "US"
+        },
+        "matchedRecords": [
+          {
+            "id": "S2-370260477",
+            "name": "Services Dawson LLC",
+            "address": "130 DEWEY RD, PANGBURN, AR",
+            "country": "US"
+          },
+          {
+            "id": "S3-534885524",
+            "name": "LLC Dawson Lhncoln",
+            "address": "130 Dewey Road, Pangburn, Arkansas",
+            "country": "US"
+          },
+          {
+            "id": "S3-915898701",
+            "name": "Dawson Lincoln",
+            "address": "130 Dewey Rd, Pangburn, Arkansas",
+            "country": "US"
+          }
+        ]
+      },
+      {
+        "outcome": "many",
+        "id": "S1-934595882",
+        "matchedIds": [
+          "S2-108516094",
+          "S2-971200132",
+          "S2-563376623",
+          "S2-251509832",
+          "S3-432000947",
+          "S3-249983498",
+          "S3-447442447"
+        ],
+        "source1": {
+          "id": "S1-934595882",
+          "name": "Penguin Barter Private Limited",
+          "address": "Unit No.16, 1St Floor, Solitaire Industrial Estate, Plot No. Ts-1, Midc, Dombivli, Thane, Maharashtra",
+          "country": "India"
+        },
+        "matchedRecords": [
+          {
+            "id": "S2-108516094",
+            "name": "PENGUIN PRIVATE LIMITED SERVICES",
+            "address": "H.NO 805 UNIT NO.16, 1ST FLOOR, SOLITAIRE INDUSTRIAL ESTATE, PLOT NO. TS-1, MIDC, DOMBIVLI, Maharashtra",
+            "country": "India"
+          },
+          {
+            "id": "S2-971200132",
+            "name": "Penguin Barter Private Ltd",
+            "address": "805 UNIT NO.16, 1ST FLOOR, SOLITAIRE INDUSTRIAL ESTATE, PLOT NO. TS-1, MIDC, DOMBIVLI, Maharashtra",
+            "country": "India"
+          },
+          {
+            "id": "S2-563376623",
+            "name": "Penguin Barter Private Ltd",
+            "address": "#805 UNIT NO.16, 1ST FLOOR, SOLITAIRE INDUSTRIAL ESTATE, PLOT NO. TS-1, MIDC, DOMBIVLI, Maharashtra",
+            "country": "India"
+          },
+          {
+            "id": "S2-251509832",
+            "name": "Penguin Barter Private",
+            "address": "#805 UNIT NO.16, 1ST FLOOR, SOLITAIRE INDUSTRIAL ESTATE, PLOT NO. TS-1, MIDC, DOMBIVLI, महाराष्ट्र",
+            "country": "India"
+          },
+          {
+            "id": "S3-432000947",
+            "name": "Limited Penguin Barter Center",
+            "address": "Unit No.16, 1St Floor, Solitaire Industrial Estate, Plot No. Ts-1, Midc, Dombivli, Thane, MH",
+            "country": "India"
+          },
+          {
+            "id": "S3-249983498",
+            "name": "Penguin Barter Private [Límited]",
+            "address": "Unit No.16, 1St Floor, Solitaire Industrial Estate, Plot No. Ts-1, Midc, Dombivli, Thane, महाराष्ट्र",
+            "country": "India"
+          },
+          {
+            "id": "S3-447442447",
+            "name": "penguin barter private limited",
+            "address": "Unit No.16, Thane, Dombivli, MH",
+            "country": "India"
+          }
+        ]
+      },
+      {
+        "outcome": "many",
+        "id": "S1-219710681",
+        "matchedIds": [
+          "S2-16768778",
+          "S2-114287282",
+          "S3-325091295"
+        ],
+        "source1": {
+          "id": "S1-219710681",
+          "name": "Hassan Family Office LLC",
+          "address": "430 10th Street, Kirkland, WA",
+          "country": "US"
+        },
+        "matchedRecords": [
+          {
+            "id": "S2-16768778",
+            "name": "HASSAN FAMILY OFFICE",
+            "address": "430. 10TH ST, KIRKLAND, WA",
+            "country": "US"
+          },
+          {
+            "id": "S2-114287282",
+            "name": "Hassan Family",
+            "address": "",
+            "country": "US"
+          },
+          {
+            "id": "S3-325091295",
+            "name": "Hassan Family",
+            "address": "430-C 10th Street, Kirkland, Washington",
+            "country": "US"
+          }
+        ]
+      },
+      {
+        "outcome": "many",
+        "id": "S1-306062729",
+        "matchedIds": [
+          "S2-151977391",
+          "S3-978251670",
+          "S3-427124719"
+        ],
+        "source1": {
+          "id": "S1-306062729",
+          "name": "Physical Therapy Bright Specialists L.L.C.",
+          "address": "8835 Canal Road, Fl 1, Yelm, WA",
+          "country": "US"
+        },
+        "matchedRecords": [
+          {
+            "id": "S2-151977391",
+            "name": "Physical Therapy Bright Specialists LLC",
+            "address": "",
+            "country": "US"
+          },
+          {
+            "id": "S3-978251670",
+            "name": "physical therapy bright specialists l.l.c.",
+            "address": "Canal Road, Washington, Fl. 1, Yelm",
+            "country": "US"
+          },
+          {
+            "id": "S3-427124719",
+            "name": "Physical Tbhry Bright Specialists L.L.C.",
+            "address": "Canal Rd, Fl 1, Yelm, Washington",
+            "country": "US"
+          }
+        ]
+      },
+      {
+        "outcome": "many",
+        "id": "S1-351924559",
+        "matchedIds": [
+          "S2-404270641",
+          "S3-998978603",
+          "S3-294414992",
+          "S3-7927173"
+        ],
+        "source1": {
+          "id": "S1-351924559",
+          "name": "Yog Services Company",
+          "address": "Plot 49B&50B, Urban Aurora, Jubilee Garden, Kothaguda, Serilingampally, K.V.Rangareddy, Telangana",
+          "country": "India"
+        },
+        "matchedRecords": [
+          {
+            "id": "S2-404270641",
+            "name": "Mr Yog-Services",
+            "address": "PLOT 49B&50B, URBAN AURORA, JUBILEE GARDEN, KOTHAGUDA, K.V.RANGAREDDY, Telangana",
+            "country": "India"
+          },
+          {
+            "id": "S3-998978603",
+            "name": "Services -- Yog",
+            "address": "Plot 49B &50B, K.v.rangareddy, TG",
+            "country": "India"
+          },
+          {
+            "id": "S3-294414992",
+            "name": "Yog Services Co",
+            "address": "Plot 49B &50B, K.v.rangareddy, TG",
+            "country": "India"
+          },
+          {
+            "id": "S3-7927173",
+            "name": "Yog Company Center",
+            "address": "Plot 49B &50B, K.v.rangareddy, TG",
+            "country": "India"
+          }
+        ]
+      },
+      {
+        "outcome": "many",
+        "id": "S1-256557422",
+        "matchedIds": [
+          "S2-606562926",
+          "S3-782188537",
+          "S3-642464588",
+          "S3-231393430"
+        ],
+        "source1": {
+          "id": "S1-256557422",
+          "name": "Melinde Anspach, MD",
+          "address": "336 29th Street, South Tucson, AZ",
+          "country": "US"
+        },
+        "matchedRecords": [
+          {
+            "id": "S2-606562926",
+            "name": "THE MELINDE-ANSPACH, MD",
+            "address": "336-B 29TH STREET, TUCSON, AZ",
+            "country": "US"
+          },
+          {
+            "id": "S3-782188537",
+            "name": "Anspach,, Melinde Services",
+            "address": "336. 29st Saint, <NULL>, Tucson, Arizona",
+            "country": "US"
+          },
+          {
+            "id": "S3-642464588",
+            "name": "Melinde Apsac, MD",
+            "address": "336. 29st Street, <NULL>, Tucson, Arizona",
+            "country": "US"
+          },
+          {
+            "id": "S3-231393430",
+            "name": "melindeanspachmd.com",
+            "address": "336. 29st Street, <NULL>, South Tucson, Arizona",
+            "country": "US"
+          }
+        ]
+      }
+    ]
+  },
+  "testOutputs": {
+    "candidateFile": "candidate_pairs.tsv.gz",
+    "candidateRows": 1732544,
+    "candidateIds": 85986019,
+    "meanCandidates": 49.63,
+    "p95Candidates": 50,
+    "maxCandidates": 50,
+    "matchingFile": "matching_results.tsv.gz",
+    "matchingRows": 1732544,
+    "selectedLinks": 5633855,
+    "emptyPredictions": 108287,
+    "oneLinkPredictions": 130869,
+    "twoOrThreeLinkPredictions": 753347,
+    "fourOrMoreLinkPredictions": 740041,
+    "meanSelectedLinks": 3.252
+  },
+  "runEvidence": {
+    "logsPresent": false,
+    "message": "No historical training logs or timings file were present in the supplied root artifacts or source package. Methodology and run scripts describe expected logging, but no run log is included here."
+  }
+}
