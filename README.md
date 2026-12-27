@@ -1,5 +1,9 @@
 # Entity Resolution Studio Dashboard
 
+## Golden Records and Identity Graph
+
+From Overview select **Watch identity formation**. Inspect **Golden Records** for source comparisons and review flags, and **Identity Graph** for recorded links. Keep identity-sample.json, identity-evaluation.json, identity.js, network.js and identity.css with the dashboard. See the [identity guide](IDENTITY_ENGINE.md) for full search, rebuilding and export instructions.
+
 This is a portable, static copy of the project dashboard. It needs no package installation, build step, backend, or external service. The browser loads the included JSON files locally over HTTP. The archive also carries the original compressed TSV data and output artifacts for optional reference or further analysis.
 
 ## Requirements
@@ -47,7 +51,8 @@ Keep these files together in the same folder:
 
 - `index.html` — dashboard layout and interface.
 - `styles.css` — presentation and responsive styling.
-- `app.js` — browser-side tabs, search, filters, and rendering.
+- `app.js`, `dashboard.js`, `shell.js` and `ui.css` — shared navigation, overview, research views and record tools.
+- `assets/` — locally hosted Inter, Plus Jakarta Sans and JetBrains Mono.
 - `demo-cases.json` — sampled test records, their candidate pools, and recorded output IDs.
 - `evidence-data.json` — sampled training labels, raw sample records, file statistics, and output summaries.
 - `README.md` — these instructions.
@@ -64,6 +69,6 @@ The page fetches the JSON files by relative path. Opening `index.html` directly 
 
 ## What the dashboard contains
 
-The dashboard has an inference artifact explorer, a pipeline/architecture view, and a data/run-evidence view. Search, filters, sample rows, candidate-pool records, and aggregate summaries are rendered from the included JSON snapshots.
+Use the sidebar to switch between Overview, Record explorer, Golden Records, Identity Graph, ML pipeline, Evaluation and Dataset explorer. Select a business on the overview to inspect its recorded candidate pool. Search, filters, sample rows, candidate-pool records, and aggregate summaries are rendered from the included JSON snapshots.
 
-This is a static artifact viewer: it does not train a model or run live inference. The compressed challenge data is supplied for optional use and is not covered by the source-code license; check the challenge organizer's terms before redistributing it. The archive does not include the training source package, model weights, historical run logs, or test ground-truth labels. Test output selections are predictions, not verified labels. The dashboard can be used offline after extraction and does not require external fonts, APIs, or network access.
+The static explorer displays saved artifacts. The compressed challenge data is supplied for optional use and is not covered by the source-code license; check the challenge organizer's terms before redistributing it. This workspace includes pipeline scripts in `ML_MODEL_FILES`. It does not include model weights, historical run logs, or test ground-truth labels. Test output selections are predictions, not verified labels. The dashboard can be used offline after extraction and does not require external fonts, APIs, or network access.

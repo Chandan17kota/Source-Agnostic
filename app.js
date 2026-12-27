@@ -144,6 +144,11 @@ function renderCaseDetail(item) {
     node("span", `badge badge-output${item.selectedIds.length === 0 ? " zero" : ""}`, outcomeLabel(item)),
     node("span", "badge", "Recorded test row"),
   );
+  for(const [label,view] of [["Golden Record ↗","golden"],["Identity Graph ↗","graph"]]){
+    const action=node("button","action",label);
+    action.onclick=()=>identityLab.open(item.id,view);
+    badges.append(action);
+  }
   top.append(badges, node("span", "case-record-id", item.id));
 
   const flow = node("div", "resolution-flow");
@@ -269,6 +274,7 @@ function updateEvidenceSummary() {
   document.querySelector("#evidence-test-links").textContent = formatted(state.evidence.testOutputs.selectedLinks);
 
   const output = state.evidence.testOutputs;
+  populateStats(output, trainRows + testRows);
   const stats = document.querySelector("#output-stats-grid");
   stats.replaceChildren();
   [
@@ -311,6 +317,11 @@ function renderEvidenceRecord(record, dataset) {
   inspector.append(list);
   const meta = node("p", "record-source-note", `${dataset.file} · sampled row · source values before normalization`);
   inspector.append(meta);
+  if(dataset.split==="Test"){
+    const lookup=node("button","action","Find linked identity →");
+    lookup.onclick=()=>identityLab.find(record.id);
+    inspector.append(lookup);
+  }
 }
 
 function renderEvidenceTable() {
@@ -501,7 +512,7 @@ searchInput.addEventListener("input", () => {
 });
 
 document.addEventListener("keydown", (event) => {
-  if (event.key === "/" && document.activeElement !== searchInput && !event.metaKey && !event.ctrlKey) {
+  if (location.hash === "#explorer" && event.key === "/" && document.activeElement !== searchInput && !event.metaKey && !event.ctrlKey) {
     event.preventDefault();
     searchInput.focus();
   }
@@ -537,6 +548,7 @@ fetch("demo-cases.json")
     if (!Array.isArray(cases) || cases.length === 0) throw new Error("The sample file is empty or has an invalid format.");
     state.cases = cases;
     state.activeId = cases[0].id;
+    populateOverview(cases);
     renderCounts();
     renderCaseList();
   })

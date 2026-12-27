@@ -1,1 +1,5 @@
 *.tsv.gz
+.identity-deps/
+generated_data/
+__pycache__/
+.venv/

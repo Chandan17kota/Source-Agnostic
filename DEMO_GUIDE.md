@@ -14,37 +14,41 @@ For technical background, see [PROJECT_DOCUMENTATION.md](PROJECT_DOCUMENTATION.m
    ```
 
 3. Open <http://127.0.0.1:8000> in Chrome or Edge. Do not double-click `index.html`; the data will not load that way.
-4. Check that the left panel lists businesses and that **All examples** shows **9**.
-5. Click all three tabs once. No internet is needed after this.
+4. Open **Record explorer** and check that the left panel lists businesses and that **All examples** shows **9**.
+5. Visit each of the seven sidebar views, then return to **Overview**. No internet is needed after this.
 
 Leave the PowerShell window open during the demo. Press `Ctrl+C` in it when you finish.
 
-> **Know this first:** the dashboard shows the *recorded output* of a completed run. It does not run the models live. Say so early; the yellow banner on the page says it too.
+> **Know this first:** the dashboard shows the *recorded output* of a completed run. It does not run the models live. Point to the **Recorded artifacts** badge in the header.
+
+## Identity walkthrough
+
+Select **Watch identity formation** on Overview. Pause to inspect the recorded connections. Open the Golden Record and compare raw and normalized text. Select **Provenance** to show why fields were selected or withheld.
 
 ## 2. Demo at a glance
 
 | Time | Where | Point to make |
 |---|---|---|
 | 0:00–1:00 | Top of page | The problem, and what this dashboard is |
-| 1:00–4:30 | Tab 01, Resolution explorer | Four real examples: match, reject, many matches, unseen country |
-| 4:30–6:30 | Tab 02, Pipeline & evaluation | The models and the scores |
-| 6:30–7:30 | Tab 03, Data & run evidence | Scale, and what is and is not verified |
+| 1:00–4:30 | Record explorer | Four real examples: match, reject, many matches, unseen country |
+| 4:30–6:30 | Evaluation and ML pipeline | The models and the scores |
+| 6:30–7:30 | Dataset explorer | Scale, and what is and is not verified |
 | 7:30–8:00 | Any | Close |
 
-**Only 3 minutes?** Do the opening, the Mountain Legacy example, the three score cards on tab 02, and the close.
+**Only 3 minutes?** Do the opening, the Mountain Legacy example, the three score cards in **Evaluation**, and the close.
 
 ## 3. The script
 
 ### Opening (1 minute)
 
-**Show:** the top of the page, then the yellow banner.
+**Show:** the Overview network and the **Recorded artifacts** badge.
 
 **Say:**
 > "The same business often appears in different databases with different spellings, address formats, even different scripts. We have three sources. For each business in Source 1, our system finds its matching records in Sources 2 and 3. Across the test set, that is 1.7 million businesses searched against almost 10 million records.
 >
 > The full run needs a GPU and about five hours, so this dashboard plays back its recorded results."
 
-### Tab 01: Resolution explorer (3.5 minutes)
+### Record explorer (3.5 minutes)
 
 Each example reads left to right: **source record → candidates → final decision**. To open one, type its name in the search box (press `/` to jump there). Clear the box before the next search.
 
@@ -86,14 +90,14 @@ Each example reads left to right: **source record → candidates → final decis
 
 **Spare example, for multiple scripts:** search `Chaos Group`. One selected record has its state written in Telugu (తెలంగాణ).
 
-### Tab 02: Pipeline & evaluation (2 minutes)
+### Evaluation and ML pipeline (2 minutes)
 
-**Do:** point at the three score cards.
+**Do:** open **Evaluation** and point at the three score cards.
 
 **Say:**
 > "Our public leaderboard score is 0.968, and 0.980 on held-out data that we did not use for any choices. The measure is F-0.5, which favours precision."
 
-**Do:** scroll to the eight stages. Expand **S2**, **S4**, **S4x** and **S6** as you name them.
+**Do:** open **ML pipeline** and scroll to the eight stages. Expand **S2**, **S4**, **S4x** and **S6** as you name them.
 
 **Say:**
 > "It works like a funnel, with cheap methods first and expensive ones last:
@@ -102,7 +106,7 @@ Each example reads left to right: **source record → candidates → final decis
 > - **S4x, a BGE cross-encoder,** is a language model that reads both records together. It is slow, so it only sees pairs XGBoost is unsure about.
 > - **S6, LightGBM,** makes the final decision using the whole group of candidates."
 
-### Tab 03: Data & run evidence (1 minute)
+### Dataset explorer (1 minute)
 
 **Do:** point at the four numbers at the top: 12.5 million training records, 11.7 million test records, 7.6 million labelled links, 5.6 million predicted links.
 

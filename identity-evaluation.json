@@ -1,0 +1,224 @@
+{
+  "All": [
+    {
+      "method": "Anchor only",
+      "n": 2000,
+      "filled": 0,
+      "correct": 0,
+      "medianMs": 0.0003
+    },
+    {
+      "method": "First available",
+      "n": 2000,
+      "filled": 1995,
+      "correct": 608,
+      "medianMs": 0.0015
+    },
+    {
+      "method": "Majority vote",
+      "n": 2000,
+      "filled": 1995,
+      "correct": 678,
+      "medianMs": 0.0081
+    },
+    {
+      "method": "Most complete",
+      "n": 2000,
+      "filled": 1938,
+      "correct": 583,
+      "medianMs": 0.0293
+    },
+    {
+      "method": "Evidence weighted",
+      "n": 2000,
+      "filled": 715,
+      "correct": 394,
+      "medianMs": 0.1419
+    }
+  ],
+  "name": [
+    {
+      "method": "Anchor only",
+      "n": 1000,
+      "filled": 0,
+      "correct": 0,
+      "medianMs": 0.0003
+    },
+    {
+      "method": "First available",
+      "n": 1000,
+      "filled": 1000,
+      "correct": 419,
+      "medianMs": 0.0016
+    },
+    {
+      "method": "Majority vote",
+      "n": 1000,
+      "filled": 1000,
+      "correct": 483,
+      "medianMs": 0.0161
+    },
+    {
+      "method": "Most complete",
+      "n": 1000,
+      "filled": 943,
+      "correct": 380,
+      "medianMs": 0.05085
+    },
+    {
+      "method": "Evidence weighted",
+      "n": 1000,
+      "filled": 452,
+      "correct": 312,
+      "medianMs": 0.1487
+    }
+  ],
+  "India": [
+    {
+      "method": "Anchor only",
+      "n": 816,
+      "filled": 0,
+      "correct": 0,
+      "medianMs": 0.0003
+    },
+    {
+      "method": "First available",
+      "n": 816,
+      "filled": 813,
+      "correct": 202,
+      "medianMs": 0.0016
+    },
+    {
+      "method": "Majority vote",
+      "n": 816,
+      "filled": 813,
+      "correct": 232,
+      "medianMs": 0.0085
+    },
+    {
+      "method": "Most complete",
+      "n": 816,
+      "filled": 802,
+      "correct": 199,
+      "medianMs": 0.0324
+    },
+    {
+      "method": "Evidence weighted",
+      "n": 816,
+      "filled": 322,
+      "correct": 142,
+      "medianMs": 0.1452
+    }
+  ],
+  "ascii": [
+    {
+      "method": "Anchor only",
+      "n": 2000,
+      "filled": 0,
+      "correct": 0,
+      "medianMs": 0.0003
+    },
+    {
+      "method": "First available",
+      "n": 2000,
+      "filled": 1995,
+      "correct": 608,
+      "medianMs": 0.0015
+    },
+    {
+      "method": "Majority vote",
+      "n": 2000,
+      "filled": 1995,
+      "correct": 678,
+      "medianMs": 0.0081
+    },
+    {
+      "method": "Most complete",
+      "n": 2000,
+      "filled": 1938,
+      "correct": 583,
+      "medianMs": 0.0293
+    },
+    {
+      "method": "Evidence weighted",
+      "n": 2000,
+      "filled": 715,
+      "correct": 394,
+      "medianMs": 0.1419
+    }
+  ],
+  "address": [
+    {
+      "method": "Anchor only",
+      "n": 1000,
+      "filled": 0,
+      "correct": 0,
+      "medianMs": 0.0003
+    },
+    {
+      "method": "First available",
+      "n": 1000,
+      "filled": 995,
+      "correct": 189,
+      "medianMs": 0.0014
+    },
+    {
+      "method": "Majority vote",
+      "n": 1000,
+      "filled": 995,
+      "correct": 195,
+      "medianMs": 0.0051
+    },
+    {
+      "method": "Most complete",
+      "n": 1000,
+      "filled": 995,
+      "correct": 203,
+      "medianMs": 0.0167
+    },
+    {
+      "method": "Evidence weighted",
+      "n": 1000,
+      "filled": 263,
+      "correct": 82,
+      "medianMs": 0.13465
+    }
+  ],
+  "US": [
+    {
+      "method": "Anchor only",
+      "n": 1184,
+      "filled": 0,
+      "correct": 0,
+      "medianMs": 0.0003
+    },
+    {
+      "method": "First available",
+      "n": 1184,
+      "filled": 1182,
+      "correct": 406,
+      "medianMs": 0.00145
+    },
+    {
+      "method": "Majority vote",
+      "n": 1184,
+      "filled": 1182,
+      "correct": 446,
+      "medianMs": 0.008
+    },
+    {
+      "method": "Most complete",
+      "n": 1184,
+      "filled": 1136,
+      "correct": 384,
+      "medianMs": 0.0276
+    },
+    {
+      "method": "Evidence weighted",
+      "n": 1184,
+      "filled": 393,
+      "correct": 252,
+      "medianMs": 0.1394
+    }
+  ]
+}

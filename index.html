@@ -3,59 +3,56 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f5f6f2" />
-    <title>Entity Resolution Studio — Artifact Explorer</title>
+    <meta name="theme-color" content="#f5f8ff" />
+    <title>Entity Resolution Studio — Research workspace</title>
     <link rel="stylesheet" href="styles.css" />
-    <script src="app.js" defer></script>
-  </head>
+    <link rel="stylesheet" href="ui.css"><script src="shell.js" defer></script><script src="app.js" defer></script>
+  <script src="dashboard.js" defer></script><link rel="stylesheet" href="identity.css"><script defer src="network.js"></script><script defer src="identity.js"></script></head>
   <body>
-    <header class="topbar">
-      <a class="brand" href="#" aria-label="Entity Resolution Studio home">
-        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-        <span>entity<span class="brand-slash">/</span>studio</span>
-      </a>
-      <div class="topbar-meta">
-        <span class="live-dot" aria-hidden="true"></span>
-        <span>Submission artifact viewer</span>
-      </div>
-    </header>
-
     <main class="page-shell">
-      <section class="page-intro">
-        <div class="eyebrow"><span>BUSINESS ENTITY RESOLUTION</span><span class="eyebrow-line"></span><span>PROJECT WALKTHROUGH</span></div>
-        <div class="intro-grid">
-          <div>
-            <h1>One record.<br /><span>Many signals.</span></h1>
-            <p class="intro-copy">
-              Explore how noisy business records are narrowed to a compact candidate pool,
-              then follow the documented matching pipeline behind the final output.
-            </p>
+      <section class="tab-panel" id="panel-overview">
+        <div class="hero box">
+          <div class="hero-copy">
+            <div class="caps">Multilingual entity resolution</div>
+            <h1>One business.<br><span>Multiple identities.</span></h1>
+            <p>Explore how the matching pipeline connects business records across languages and sources, from initial candidates to recorded matches.</p>
+            <div class="actions"><a class="action blue" href="#explorer" data-icon="explorer">Explore records</a><a class="action" href="#pipeline">View ML pipeline →</a></div>
           </div>
-          <div class="intro-aside">
-            <div class="aside-index">01 <span>/</span> 02</div>
-            <p>Browse exact records from the supplied run, or open the architecture view for the complete training and inference cascade.</p>
-          </div>
+          <a class="constellation" id="constellation" href="#explorer" aria-label="Explore this recorded business network"></a>
+        </div>
+        <div id="totals"></div>
+        <div id="identityBanner" class="box idRow"><div><div class="caps">Identity consolidation</div><h3>From matched records to one profile</h3><p id="identityOverview">Inspect supporting records, recovered fields and disagreements.</p></div><div class="actions"><a class="action" href="#golden">Golden Records</a><button class="action blue" id="watchHome">▶ Watch identity formation</button></div></div>
+        <div class="summaryGrid">
+          <article class="box"><div class="heading"><h3>Recorded matches</h3><a href="#explorer">All samples →</a></div><div id="samples"></div></article>
+          <article class="box"><div class="heading"><h3>Links per business</h3><a href="#evidence">Test data →</a></div><div id="distribution"></div></article>
         </div>
       </section>
-
-      <aside class="provenance-banner" aria-label="Artifact provenance notice">
-        <span class="notice-icon" aria-hidden="true">i</span>
-        <p><strong>Recorded artifact playback.</strong> The examples below are read from the supplied TSV outputs. This page does not run a model or retrain anything; the outputs contain no per-pair confidence scores or explanations, so none are invented here.</p>
-      </aside>
-
-      <nav class="tabs" role="tablist" aria-label="Project views">
-        <button class="tab-button is-active" id="tab-explorer" type="button" role="tab" aria-selected="true" aria-controls="panel-explorer" data-tab="explorer">
-          <span class="tab-number">01</span><span>Resolution explorer</span><span class="tab-arrow" aria-hidden="true">↗</span>
-        </button>
-        <button class="tab-button" id="tab-pipeline" type="button" role="tab" aria-selected="false" aria-controls="panel-pipeline" data-tab="pipeline" tabindex="-1">
-          <span class="tab-number">02</span><span>Pipeline &amp; evaluation</span><span class="tab-arrow" aria-hidden="true">↗</span>
-        </button>
-        <button class="tab-button" id="tab-evidence" type="button" role="tab" aria-selected="false" aria-controls="panel-evidence" data-tab="evidence" tabindex="-1">
-          <span class="tab-number">03</span><span>Data &amp; run evidence</span><span class="tab-arrow" aria-hidden="true">↗</span>
-        </button>
-      </nav>
-
-      <section class="tab-panel" id="panel-explorer" role="tabpanel" aria-labelledby="tab-explorer">
+      <section class="tab-panel identity" id="panel-golden" hidden>
+        <div class="idRow"><div><div class="caps">S8 · Evidence and provenance</div><h2>Golden Records</h2></div>
+        <div class="actions"><select id="coverage" aria-label="Dataset coverage"><option value="sample">Portable sample</option><option value="full">Full index</option></select><button id="exportPage" class="action">Export page ↓</button></div></div>
+        <p id="scope" role="status"></p><div id="goldStats"></div>
+        <div id="goldList" class="box">
+          <div class="idTools">
+            <input id="goldSearch" type="search" placeholder="Search business, alias or ID" aria-label="Search business, alias or ID">
+            <select id="goldCountry" aria-label="Country"><option value="">All countries</option><option>India</option><option>US</option><option>France</option></select>
+            <select id="goldStatus" aria-label="Status"><option value="">All statuses</option><option>Resolved</option><option>Recovered</option><option>Review</option><option>Singleton</option></select>
+            <select id="goldSources" aria-label="Sources"><option value="0">All sources</option><option value="1">1 source</option><option value="2">2 sources</option><option value="3">3 sources</option></select>
+            <select id="goldConflict" aria-label="Conflict field"><option value="">All fields</option><option value="name">Name review</option><option value="address">Address review</option><option value="building">Number review</option><option value="country">Country review</option></select>
+            <select id="goldSort" aria-label="Sort"><option value="id">Identity ID</option><option value="largest">Most records</option><option value="complete">Most complete</option><option value="incomplete">Least complete</option></select>
+            <label><input type="checkbox" id="onlyRecovery"> Recovered fields</label>
+          </div>
+          <div id="goldResults" aria-live="polite"></div>
+          <div class="idRow"><span id="pageInfo"></span><div class="actions"><button id="pagePrev" class="action">← Previous</button><button id="pageNext" class="action">Next →</button></div></div>
+        </div><div id="profile" hidden></div>
+      </section>
+      <section class="tab-panel identity" id="panel-graph" hidden>
+        <div class="idRow"><div><div class="caps">S9 · Recorded relationships</div><h2>Identity Graph</h2></div>
+        <div class="actions"><button class="action" id="graphProfile">Open profile →</button><button class="action blue" id="watch">▶ Watch identity formation</button></div></div>
+        <div class="idTools"><label>Business <input id="graphSearch" placeholder="Name or ID" aria-label="Find graph"></label><select id="graphPicker" aria-label="Select identity"></select><button class="action" id="graphBrowse">Browse all →</button></div>
+        <div id="graphWorkspace" class="box"></div>
+      </section>
+      <dialog id="downloadDialog" class="identity"><div class="idRow"><h3>Export records</h3><button class="action" id="dismiss">Close</button></div><p id="exportHint"></p><div class="actions"><button data-fmt="json" class="action blue">JSON</button><button data-fmt="csv" class="action">CSV</button><button data-fmt="xlsx" class="action">Excel</button></div></dialog>
+      <section class="tab-panel" id="panel-explorer" hidden aria-label="Record explorer">
         <div class="section-heading">
           <div>
             <div class="section-kicker">TEST OUTPUTS / SAMPLE VIEW</div>
@@ -95,7 +92,7 @@
         </div>
       </section>
 
-      <section class="tab-panel is-hidden" id="panel-evidence" role="tabpanel" aria-labelledby="tab-evidence" hidden>
+      <section class="tab-panel is-hidden" id="panel-evidence" aria-label="Dataset explorer" hidden>
         <div class="section-heading">
           <div>
             <div class="section-kicker">RAW INPUTS / OUTPUT FILES / PROVENANCE</div>
@@ -184,11 +181,11 @@
         <div class="method-note evidence-scope"><span class="notice-icon" aria-hidden="true">i</span><p><strong>Evidence boundary:</strong> Row counts, samples, country distributions, and output counts above are derived from supplied files. Architecture and score claims are attributed to the supplied methodology. Missing logs and test labels are not inferred or fabricated.</p></div>
       </section>
 
-      <section class="tab-panel is-hidden" id="panel-pipeline" role="tabpanel" aria-labelledby="tab-pipeline" hidden>
+      <section class="tab-panel is-hidden" id="panel-evaluation" aria-label="Evaluation" hidden>
         <div class="section-heading">
           <div>
             <div class="section-kicker">DOCUMENTED METHOD / REPORTED RESULTS</div>
-            <h2>From raw records to a decision</h2>
+            <h2>Model evaluation</h2>
           </div>
           <div class="reported-tag"><span>↗</span> Reported in submission methodology</div>
         </div>
@@ -243,6 +240,11 @@
           </article>
         </div>
 
+      <article class="identity box" id="study"><div class="idRow"><h3>Golden Record reconstruction</h3><select id="studySlice" aria-label="Evaluation subset"></select></div><div id="studyData"></div></article>
+      </section>
+        <section class="tab-panel" id="panel-pipeline" hidden>
+        <div class="section-heading"><div><div class="section-kicker">DOCUMENTED ARCHITECTURE</div><h2>From raw records to a decision</h2></div><button class="action blue" id="playPipeline">▶ Trace pipeline</button></div>
+        <div id="pipelineSteps"></div><div class="box" id="stageInfo" aria-live="polite"></div>
         <div class="architecture-heading">
           <div><div class="section-kicker">THE DOCUMENTED CASCADE</div><h3>Eight stages. One precision-first decision.</h3></div>
           <p>Open each stage to see its role and the implementation details described in the submission.</p>
@@ -282,6 +284,7 @@
           </details>
         </div>
 
+        <div class="identity box" id="extension"><div class="caps">Downstream · after S6</div><h3>Identity consolidation</h3><div class="idRow"><span>S7 · Group selected IDs by anchor</span><a href="#golden">S8 · Select supported attributes →</a><a href="#graph">S9 · Explore identity evidence →</a></div></div>
         <div class="challenges-heading">
           <div><div class="section-kicker">WHAT MAKES THIS HARD</div><h3>Failure modes the pipeline has to manage</h3></div>
         </div>
@@ -295,6 +298,4 @@
       </section>
     </main>
 
-    <footer class="footer"><span>ENTITY / STUDIO</span><span>BUSINESS ENTITY RESOLUTION · ARTIFACT VIEWER</span></footer>
-  </body>
-</html>
+    </body></html>
